@@ -22,3 +22,6 @@ cd frontend3
 npm install
 npm run dev
 ```
+
+## Environment Configuration
+Copy `frontend3/.env.example` to `frontend3/.env` and set `VITE_API_URL` to your running Flask backend URL (default: `http://localhost:5000`).
