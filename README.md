@@ -25,3 +25,13 @@ npm run dev
 
 ## Environment Configuration
 Copy `frontend3/.env.example` to `frontend3/.env` and set `VITE_API_URL` to your running Flask backend URL (default: `http://localhost:5000`).
+
+## Verify Environment
+Before launching the backend, you can verify all Python packages and model checkpoints:
+```bash
+python scripts/check_env.py
+```
+
+## Troubleshooting
+- **CORS or API connection errors**: Ensure `newbackend.py` is running and `VITE_API_URL` in `frontend3/.env` matches the backend host and port.
+- **Webcam not detected**: Grant camera permissions in your browser and ensure no other application is locking the camera device.
